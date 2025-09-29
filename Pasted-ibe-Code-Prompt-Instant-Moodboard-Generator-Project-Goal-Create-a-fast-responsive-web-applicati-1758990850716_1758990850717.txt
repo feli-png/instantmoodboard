@@ -1,0 +1,43 @@
+ibe Code Prompt: Instant Moodboard Generator
+🎯 Project Goal
+Create a fast, responsive web application that instantly generates a comprehensive design moodboard based on user-inputted vibe tags. The application should serve as a quick source of visual inspiration for designers, particularly those exploring initial concepts.
+
+✨ Core Functionality
+1. Input & Tag Translation
+Input: A single, prominent text field for the user to type their desired theme (e.g., "dreamy underwater city," "cozy autumnal cabin").
+
+Tag Translation: The application's logic must translate the input phrase into 3-5 distinct adjective/mood keywords (e.g., "ethereal, aquatic, calm, futuristic"). These keywords will drive the rest of the generation process.
+
+2. Moodboard Generation
+The application must generate the following components based on the processed keywords and display them in a clear, grid-based layout:
+
+Keywords: Display the 3-5 processed adjective/mood tags prominently.
+
+Color Palette: Generate a set of 4-5 harmonious colors.
+
+Display the color swatch and the corresponding HEX code for each color.
+
+Imagery: Fetch 3-4 high-quality, relevant images.
+
+Images must be sourced from a free API like Unsplash.
+
+Image search queries must be intelligently constructed from the vibe tags (e.g., searching for "ocean + futuristic").
+
+Typography Suggestion: Provide 1-2 font suggestions (e.g., 'Montserrat' or 'Cormorant Garamond').
+
+Identify the suggested font style/vibe (e.g., "Modern Sans-Serif," "Elegant Script"). Suggestion: Use Google Fonts for easy implementation.
+
+3. Interactive Tools
+Shuffle Button: Re-runs the generation process using the same original vibe tags. This should fetch new images and generate a new color palette, keeping the core theme intact.
+
+Random Vibe Button: Generates a completely random theme (e.g., "Tropical Disco," "Industrial Loft"). The full moodboard generation process should then execute for this new, random theme.
+
+4. Output & Sharing
+Save as PNG: A button to export and download the entire rendered moodboard grid (colors, images, text, and keywords) as a single PNG image file.
+
+Share Link: A button that generates a shareable URL (e.g., vibe-board.app/?vibe=dreamy+underwater+city). This link must instantly load the exact same moodboard when accessed.
+
+🛠️ Data Sources / APIs
+Unsplash API: For fetching high-quality, free images.
+
+Google Fonts API: For easy integration and display of typography suggestions.
